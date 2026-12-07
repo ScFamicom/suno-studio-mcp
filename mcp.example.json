@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "suno-official": {
+      "serverUrl": "https://api.suno.com/mcp"
+    },
+    "suno-studio": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/mcp/studio-server.cjs",
+        "--data-dir=${PLUGIN_DATA}"
+      ],
+      "env": {
+        "SUNO_STUDIO_PRESETS_PATH": ""
+      }
+    },
+    "reaper": {
+      "command": "${REAPER_MCP_BIN}",
+      "args": []
+    }
+  }
+}

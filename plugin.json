@@ -1,0 +1,12 @@
+{
+  "name": "suno-studio",
+  "displayName": "Suno Studio MCP",
+  "version": "3.0.0",
+  "description": "Console graphique MCP App (ui://) pour orchestrer la production musicale V6 sur Suno MCP et le mixage/mastering broadcast dans REAPER DAW.",
+  "suggestedPrompts": [
+    "Ouvre le Suno Studio dans le panneau latéral",
+    "Prépare un Master Prompt V6 en suivant le protocole en 4 étapes",
+    "Vérifie la connexion REAPER et analyse le loudness LUFS du projet actif"
+  ],
+  "license": "MIT"
+}

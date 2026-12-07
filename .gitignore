@@ -1,0 +1,58 @@
+# Secrets, local configuration & environment variables
+.env
+.env.*
+!.env.example
+mcp_config.json
+!mcp.example.json
+studio.json
+suno.json
+*.local.json
+*secret*
+*token*
+*cookie*
+*credentials*
+*.pem
+*.key
+
+# Local data & backups
+data/
+*.bak
+*.log
+*.tmp
+
+# Python / Node dependencies & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.cache/
+.pytest_cache/
+.ruff_cache/
+
+# Heavy audio, video & image media assets
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.aac
+*.m4a
+*.aiff
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.psd
+*.rpp-bak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
